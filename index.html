@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Hope Cherono | geospatialist & Developer</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home"><i class="fas fa-globe-africa"></i> Hope Cherono</a>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                
+               
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hope Cherono</h1>
+            <p>Geospatialist &  Developer</p>
+            <div class="tagline">Transforming spatial data into intelligent solutions</div>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-title">
+            <h2>About Me</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Geospatial Solutions Specialist</h3>
+                <p>I'm a passionate geospatialist with expertise in spatial data analysis, GIS applications, and full-stack web development. My work focuses on creating innovative solutions that bridge the gap between geospatial technology and practical applications.</p>
+                <p>With a strong foundation in Python, Java, JavaScript, and geospatial libraries, I develop applications that process, visualize, and analyze spatial data to solve real-world problems.</p>
+                <p>My experience includes working with Django, PostgreSQL/PostGIS, and various mapping libraries to create robust web applications that leverage the power of location intelligence.</p>
+                <a href="#contact" class="btn">Get In Touch</a>
+            </div>
+            <div class="profile-img">
+                <!-- Placeholder for profile image -->
+                <div style="width:100%;height:400px;background:linear-gradient(135deg, #3498db, #2c3e50);display:flex;align-items:center;justify-content:center;color:white;font-size:1.5rem;">
+                    <img src="Cherono/images/9eefbe89852044d989c69d68e15b8daf(1).jpg" alt="">
+                    <i class="fas fa-user" style="font-size:4rem;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="section-title">
+            <h2>My Skills</h2>
+        </div>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3><i class="fas fa-map-marked-alt"></i> Geospatial</h3>
+                <ul class="skill-list">
+                    <li><i class="fas fa-check"></i> GIS Analysis & Mapping</li>
+                    <li><i class="fas fa-check"></i> Remote Sensing</li>
+                    <li><i class="fas fa-check"></i> Spatial Data Processing</li>
+                    <li><i class="fas fa-check"></i> Cartography & Visualization</li>
+                    <li><i class="fas fa-check"></i> Geodatabase Management</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Programming</h3>
+                <ul class="skill-list">
+                    <li><i class="fas fa-check"></i> Python (Geopandas, Rasterio)</li>
+                    <li><i class="fas fa-check"></i> Java</li>
+                    <li><i class="fas fa-check"></i> JavaScript</li>
+                    <li><i class="fas fa-check"></i> HTML5 & CSS3</li>
+                    <li><i class="fas fa-check"></i> SQL & PostGIS</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-layer-group"></i> Frameworks & Tools</h3>
+                <ul class="skill-list">
+                    <li><i class="fas fa-check"></i> Django & Django REST</li>
+                    <li><i class="fas fa-check"></i> PostgreSQL/PostGIS</li>
+                    <li><i class="fas fa-check"></i> Leaflet & OpenLayers</li>
+                    <li><i class="fas fa-check"></i> QGIS & ArcGIS</li>
+                    <li><i class="fas fa-check"></i> Git & GitHub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-title">
+            <h2>My Projects</h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, #3498db, #2c3e50);display:flex;align-items:center;justify-content:center;color:white;">
+                        <i class="fas fa-map" style="font-size:3rem;"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Land Use Change Detection</h3>
+                    <p>A web application that analyzes satellite imagery to detect and visualize land use changes over time.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Django</span>
+                        <span class="project-tag">PostGIS</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, #e74c3c, #c0392b);display:flex;align-items:center;justify-content:center;color:white;">
+                        <i class="fas fa-chart-line" style="font-size:3rem;"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Urban Growth Analytics</h3>
+                    <p>Spatial analysis platform for tracking and predicting urban expansion patterns in developing cities.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">GeoPandas</span>
+                        <span class="project-tag">Machine Learning</span>
+                        <span class="project-tag">D3.js</span>
+                    </div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <div style="width:100%;height:100%;background:linear-gradient(135deg, #2ecc71, #27ae60);display:flex;align-items:center;justify-content:center;color:white;">
+                        <i class="fas fa-tree" style="font-size:3rem;"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Forest Monitoring System</h3>
+                    <p>Real-time forest cover monitoring system with change detection alerts and reporting capabilities.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Java</span>
+                        <span class="project-tag">PostgreSQL</span>
+                        <span class="project-tag">Leaflet</span>
+                        <span class="project-tag">REST API</span>
+                    </div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p>I'm always interested in new opportunities and collaborations. Feel free to reach out if you have a project in mind or just want to connect!</p>
+                <ul class="contact-details">
+                    <li><i class="fas fa-envelope"></i> hope.cherono@example.com</li>
+                    <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                </ul>
+                <div class="footer-social">
+                    <a href="https://linkedin.com" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Hope Cherono</h3>
+                <p>Geospatialist & Full-Stack Developer specializing in creating intelligent spatial solutions.</p>
+                <div class="footer-social">
+                    <a href="https://linkedin.com" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">GIS Analysis</a></li>
+                    <li><a href="#">Web Mapping</a></li>
+                    <li><a href="#">Spatial Database Design</a></li>
+                    <li><a href="#">Custom Web Applications</a></li>
+                    <li><a href="#">Data Visualization</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Hope Cherono. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
